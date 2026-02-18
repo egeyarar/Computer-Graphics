@@ -1,0 +1,8 @@
+# CMake generated Testfile for 
+# Source directory: E:/_uni/CG/project
+# Build directory: E:/_uni/CG/project/out/build/x64-Release
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("framework")
+subdirs("tests")

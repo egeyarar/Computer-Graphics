@@ -1,0 +1,469 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						16
+					],
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				},
+				{
+					"build" : "framework",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-framework-RelWithDebInfo-beda9666560c34841701.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "framework",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "framework/third_party",
+					"childIndexes" : 
+					[
+						3,
+						5,
+						7,
+						8,
+						9,
+						10,
+						12,
+						13,
+						14,
+						15
+					],
+					"jsonFile" : "directory-framework.third_party-RelWithDebInfo-86f340e663f5e295bc9b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "framework/third_party"
+				},
+				{
+					"build" : "framework/third_party/catch2",
+					"childIndexes" : 
+					[
+						4
+					],
+					"jsonFile" : "directory-framework.third_party.catch2-RelWithDebInfo-e49ad868b6b0088c6417.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 1,
+					"source" : "framework/third_party/catch2"
+				},
+				{
+					"build" : "framework/third_party/catch2/src",
+					"jsonFile" : "directory-framework.third_party.catch2.src-RelWithDebInfo-b4545d8872194d38ad52.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "framework/third_party/catch2/src",
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"build" : "framework/third_party/glm",
+					"childIndexes" : 
+					[
+						6
+					],
+					"jsonFile" : "directory-framework.third_party.glm-RelWithDebInfo-b81a436048776e546a14.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "framework/third_party/glm",
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"build" : "framework/third_party/glm/glm",
+					"jsonFile" : "directory-framework.third_party.glm.glm-RelWithDebInfo-b39ec6c24985c9ab67cc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 2,
+					"source" : "framework/third_party/glm/glm"
+				},
+				{
+					"build" : "framework/third_party/fmt",
+					"jsonFile" : "directory-framework.third_party.fmt-RelWithDebInfo-3e87864ee990a283ee4b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/fmt",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "framework/third_party/tinyobjloader",
+					"jsonFile" : "directory-framework.third_party.tinyobjloader-RelWithDebInfo-476db45bb0bb40fc9bd8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/tinyobjloader",
+					"targetIndexes" : 
+					[
+						11
+					]
+				},
+				{
+					"build" : "framework/third_party/glad",
+					"jsonFile" : "directory-framework.third_party.glad-RelWithDebInfo-b9376995185d845d9507.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/glad",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "framework/third_party/glfw3",
+					"childIndexes" : 
+					[
+						11
+					],
+					"jsonFile" : "directory-framework.third_party.glfw3-RelWithDebInfo-fa1b53d02e1f0f60b707.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 3,
+					"source" : "framework/third_party/glfw3"
+				},
+				{
+					"build" : "framework/third_party/glfw3/src",
+					"jsonFile" : "directory-framework.third_party.glfw3.src-RelWithDebInfo-75faff5dd182087c3365.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 10,
+					"projectIndex" : 3,
+					"source" : "framework/third_party/glfw3/src",
+					"targetIndexes" : 
+					[
+						8,
+						13
+					]
+				},
+				{
+					"build" : "framework/third_party/imgui",
+					"jsonFile" : "directory-framework.third_party.imgui-RelWithDebInfo-8b443a151260be0d2656.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/imgui",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "framework/third_party/stb",
+					"jsonFile" : "directory-framework.third_party.stb-RelWithDebInfo-05fb1713e3f468db1d01.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/stb"
+				},
+				{
+					"build" : "framework/third_party/nativefiledialog",
+					"jsonFile" : "directory-framework.third_party.nativefiledialog-RelWithDebInfo-acee690850770faf001a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/nativefiledialog",
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"build" : "framework/third_party/toml",
+					"jsonFile" : "directory-framework.third_party.toml-RelWithDebInfo-31cec9c7a40fb449b0f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "framework/third_party/toml"
+				},
+				{
+					"build" : "tests",
+					"jsonFile" : "directory-tests-RelWithDebInfo-70e4927a02b591d5c1f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						7,
+						8,
+						9,
+						12,
+						13,
+						14,
+						15,
+						16
+					],
+					"name" : "ComputerGraphics",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						6,
+						7,
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3,
+						4
+					],
+					"name" : "Catch2",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5,
+						6
+					],
+					"name" : "glm",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						10,
+						11
+					],
+					"name" : "GLFW",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						8,
+						13
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Bachelor_FinalProject::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bachelor_FinalProject-RelWithDebInfo-037f8591f4de32a6a743.json",
+					"name" : "Bachelor_FinalProject",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Bachelor_FinalProjectLib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bachelor_FinalProjectLib-RelWithDebInfo-badd212eb8152e2b4974.json",
+					"name" : "Bachelor_FinalProjectLib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 16,
+					"id" : "Bachelor_FinalProjectTests::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-Bachelor_FinalProjectTests-RelWithDebInfo-b10b2ad24bf8482e098b.json",
+					"name" : "Bachelor_FinalProjectTests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "CGFramework::@217a96c3a62328a73ef4",
+					"jsonFile" : "target-CGFramework-RelWithDebInfo-ea9dac93574801958b2b.json",
+					"name" : "CGFramework",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "Catch2::@5d14516d7c572ca1c0b9",
+					"jsonFile" : "target-Catch2-RelWithDebInfo-007ea796017b03cd20d3.json",
+					"name" : "Catch2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "Catch2WithMain::@5d14516d7c572ca1c0b9",
+					"jsonFile" : "target-Catch2WithMain-RelWithDebInfo-6142a9fe1eeb6d38b11c.json",
+					"name" : "Catch2WithMain",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "fmt::@0dd0d94e1dc15276fb9a",
+					"jsonFile" : "target-fmt-RelWithDebInfo-e383033f22ff0ca8cac2.json",
+					"name" : "fmt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "glad::@37fc3951361369fd0aab",
+					"jsonFile" : "target-glad-RelWithDebInfo-239540a4408e3964a0c1.json",
+					"name" : "glad",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "glfw::@1ea9373b6bb5e4d316d5",
+					"jsonFile" : "target-glfw-RelWithDebInfo-5c98e8d8a9849f813a02.json",
+					"name" : "glfw",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "imgui::@d93b9608dfe271870d34",
+					"jsonFile" : "target-imgui-RelWithDebInfo-5ade99a974f9b984b3c0.json",
+					"name" : "imgui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "nativefiledialog::@5dc90a60f82ed0bfb84e",
+					"jsonFile" : "target-nativefiledialog-RelWithDebInfo-b4c8e1f7fa8e09e9ab7e.json",
+					"name" : "nativefiledialog",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "tinyobjloader::@9b74d22b9aa34cf3c85f",
+					"jsonFile" : "target-tinyobjloader-RelWithDebInfo-3e2f9382cf5de15beaa9.json",
+					"name" : "tinyobjloader",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "uninstall::@3d52fb0c6669cf922159",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-4dfb90ab15ba4407d2d8.json",
+					"name" : "uninstall",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "update_mappings::@1ea9373b6bb5e4d316d5",
+					"jsonFile" : "target-update_mappings-RelWithDebInfo-a9591c99db2d753d894e.json",
+					"name" : "update_mappings",
+					"projectIndex" : 3
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/_uni/CG/project/out/build/x64-Release",
+		"source" : "E:/_uni/CG/project"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
